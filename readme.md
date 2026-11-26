@@ -1,20 +1,20 @@
-# Hi, I'm Luiz 👋
+## Hi, I'm Luiz 👋
 
-**Full Stack Developer** · Founder of [Zione Tecnologia](https://www.zionetec.com.br) · CTO at [Leadcultura](https://leadcultura.com.br)
+**Full Stack Developer** · TypeScript, React, Next.js, Node.js, PostgreSQL
 
-[![Website](https://img.shields.io/static/v1?label=Website&message=lhmoreno.com&color=0a66c2&style=for-the-badge)](https://www.lhmoreno.com/en)&nbsp;
-[![LinkedIn](https://img.shields.io/static/v1?label=LinkedIn&message=lhmoreno&color=0a66c2&style=for-the-badge)](https://www.linkedin.com/in/lhmoreno/)&nbsp;
-[![Instagram](https://img.shields.io/static/v1?label=Instagram&message=%40lhmorenoz&color=0a66c2&style=for-the-badge)](https://www.instagram.com/lhmorenoz/)&nbsp;
-[![X](https://img.shields.io/static/v1?label=X&message=%40lhmorenoti&color=0a66c2&style=for-the-badge)](https://x.com/lhmorenoti)&nbsp;
-[![Email](https://img.shields.io/static/v1?label=Email&message=luiz%40lhmoreno.com&color=0a66c2&style=for-the-badge)](mailto:luiz@lhmoreno.com)
+I build web products end to end, from data modeling and APIs to the frontend and the infrastructure that runs them in production.
 
-I build web products, custom systems and integrations end to end, from data modeling and APIs to the infrastructure that runs them in production.
+Most of my work is on systems that sell and serve customers: WhatsApp Business Platform integrations, AI agents that answer and qualify leads, CRM integrations, automations and SaaS platforms.
 
-Lately I've been focused on AI-powered marketing and sales automation: agents that answer and qualify leads on WhatsApp, automated follow-ups, and integrations between CRMs, messaging and internal tools that help companies sell more with less manual work.
+### Projects in production
 
-## Tech I work with
+- **AgroSDR**: AI agents that answer and qualify leads on WhatsApp for agribusiness companies, handling 800+ conversations per month
+- **Influenciadores do Agro**: platform connecting agribusiness companies to influencers, with 120+ registered creators
+- **SiteLeve**: SaaS that builds websites for small businesses, with niche templates and personalized previews served by subdomain
 
-<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,nextjs,react,astro,tailwind,postgres,prisma,redis,mongodb,supabase,docker,cloudflare,vercel,py&perline=8" alt="TypeScript, Node.js, NestJS, Next.js, React, Astro, Tailwind CSS, PostgreSQL, Prisma, Redis, MongoDB, Supabase, Docker, Cloudflare, Vercel, Python" />
+My open source projects are pinned below.
+
+### Tech I work with
 
 - **Languages:** TypeScript, JavaScript, Python
 - **Frontend:** React, Next.js, Astro, TanStack Router & Query, Tailwind CSS, shadcn/ui
@@ -25,15 +25,14 @@ Lately I've been focused on AI-powered marketing and sales automation: agents th
 - **Infra:** Docker Swarm, Traefik, Cloudflare Workers, Vercel, Turborepo monorepos
 - **Testing:** Vitest, Jest, Playwright
 
-## Experience
+### Experience
 
-- **Founder**, Zione Tecnologia · Sep 2026 – present
-- **CTO**, Leadcultura · Jun 2025 – present
-- **Full Stack Developer**, CHA Social · Apr 2025 – Aug 2025
+- **Leadcultura** · Jun 2025 – present
+- **CHA Social**, Full Stack Developer · Apr 2025 – Aug 2025
 - **Freelance Developer** · Nov 2022 – Mar 2025
 
-Most of my code lives in private repositories for clients and products, so what's public here is only part of the picture.
+### Contact
 
-## Let's talk
+Based in Itararé, Brazil, working remotely. If you're interested in working together, email me at **luiz@lhmoreno.com**.
 
-Based in Itararé, Brazil, working remotely. If you have a project in mind or just want to talk tech, email me at [luiz@lhmoreno.com](mailto:luiz@lhmoreno.com) or reach out on any of the links above.
+[LinkedIn](https://www.linkedin.com/in/lhmoreno)
